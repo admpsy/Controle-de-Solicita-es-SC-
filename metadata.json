@@ -1,0 +1,6 @@
+{
+  "name": "Tiger Rentank SC",
+  "description": "Sistema de Controle de Solicitações de Compras (SC) da Tiger Rentank com dashboard, workflow de aprovação, cadastro de produtos, centros de custo e locais de entrega.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
